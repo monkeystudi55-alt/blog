@@ -41,3 +41,6 @@ article figcaption{font-size:13px;color:var(--sub);margin-top:6px}
 .note b.t{display:block;font:600 12px/1 var(--mono);color:var(--orange);margin-bottom:8px;letter-spacing:.02em}
 .note p{margin:0 0 8px}.note p:last-child{margin:0}
 .next{margin-top:40px;padding-top:16px;border-top:1px dashed var(--line);color:var(--sub)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.pair figure{margin:0}
+@media(max-width:560px){.pair{grid-template-columns:1fr}}
