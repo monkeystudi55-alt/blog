@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /posts/_template.html
+Sitemap: https://blog.geoenghub.com/sitemap.xml

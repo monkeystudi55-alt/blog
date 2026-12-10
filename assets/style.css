@@ -1,0 +1,29 @@
+/* 디자인: 작업대(tools.geoenghub.com)와 같은 DESIGN.md (모눈종이 + 검정 구조 + 주황 강조 + 연두 하이라이트) */
+:root{color-scheme:light dark;--bg:#fafafa;--ink:#000;--sub:#6c6c6c;--line:#e0e0e0;--panel:#f1f1f1;--orange:#ff5b29;--hl:#f5ff80;--hard:#000;--grid:rgba(0,0,0,.045);
+--sans:"Geist","Noto Sans KR",system-ui,sans-serif;--mono:"Geist Mono","Noto Sans KR",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--ink:#fafafa;--sub:#b3b3b3;--line:#333;--panel:#222;--orange:#ff6a3d;--hl:rgba(245,255,128,.16);--hard:#fafafa;--grid:rgba(255,255,255,.05)}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--sans)}
+body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+a{color:inherit}
+.top{border-bottom:1px solid var(--hard);background:var(--bg)}
+.top .in{max-width:760px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;align-items:center;font-size:14px}
+.top a{text-decoration:none}.top .sp{flex:1}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:40px;line-height:1.15;letter-spacing:-.03em;margin:0 0 12px}
+h1 em{font-style:normal;color:var(--orange)}
+h2{font-size:24px;letter-spacing:-.02em;margin:40px 0 12px}
+.lead{color:var(--sub);font-size:18px;margin:0 0 24px}
+.ai{display:inline-block;font:600 12px/1 var(--mono);background:var(--hl);color:var(--ink);border:1px solid var(--hard);border-radius:999px;padding:5px 10px;margin-bottom:16px}
+.box{background:var(--bg);border:1px solid var(--hard);box-shadow:5px 5px 0 var(--hard);padding:18px 22px;margin:24px 0}
+.box p{margin:0 0 8px}.box p:last-child{margin:0}
+.posts{list-style:none;padding:0;margin:0}
+.posts li{border-top:1px solid var(--line);padding:14px 0}
+.posts a{text-decoration:none;font-weight:600;font-size:18px}
+.posts a:hover{color:var(--orange)}
+.meta{font:13px var(--mono);color:var(--sub)}
+.empty{color:var(--sub)}
+article p{margin:0 0 16px}
+article blockquote{margin:16px 0;padding:8px 16px;border-left:3px solid var(--orange);background:var(--panel)}
+code{font:14px var(--mono);background:var(--panel);padding:1px 5px}
+footer{max-width:760px;margin:0 auto;padding:24px 20px 48px;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
