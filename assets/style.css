@@ -27,3 +27,17 @@ article p{margin:0 0 16px}
 article blockquote{margin:16px 0;padding:8px 16px;border-left:3px solid var(--orange);background:var(--panel)}
 code{font:14px var(--mono);background:var(--panel);padding:1px 5px}
 footer{max-width:760px;margin:0 auto;padding:24px 20px 48px;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
+/* 글 본문 부품 */
+article h2{font-size:22px;margin:40px 0 12px}
+article figure{margin:24px 0}
+article figure img{display:block;max-width:100%;height:auto;border:1px solid var(--hard)}
+article figcaption{font-size:13px;color:var(--sub);margin-top:6px}
+.chat{margin:20px 0;display:flex;flex-direction:column;gap:8px}
+.chat .msg{max-width:88%;padding:10px 14px;border:1px solid var(--hard);font-size:15px;line-height:1.6}
+.chat .msg .who{display:block;font:600 11px/1 var(--mono);color:var(--sub);margin-bottom:6px}
+.chat .boss{align-self:flex-start;background:var(--hl)}
+.chat .me{align-self:flex-end;background:var(--panel)}
+.note{border:1px solid var(--hard);box-shadow:5px 5px 0 var(--hard);padding:14px 18px;margin:28px 0;font-size:15px}
+.note b.t{display:block;font:600 12px/1 var(--mono);color:var(--orange);margin-bottom:8px;letter-spacing:.02em}
+.note p{margin:0 0 8px}.note p:last-child{margin:0}
+.next{margin-top:40px;padding-top:16px;border-top:1px dashed var(--line);color:var(--sub)}
