@@ -44,3 +44,13 @@ article figcaption{font-size:13px;color:var(--sub);margin-top:6px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
 .pair figure{margin:0}
 @media(max-width:560px){.pair{grid-template-columns:1fr}}
+.postnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 8px}
+.postnav a,.postnav .none{display:block;border:1px solid var(--hard);border-radius:12px;padding:12px 14px;text-decoration:none;background:var(--bg);box-shadow:4px 4px 0 var(--hard)}
+.postnav .none{border-style:dashed;box-shadow:none;color:var(--sub)}
+.postnav .prev.none{visibility:hidden}
+.postnav .nextp{text-align:right}
+.postnav .k{display:block;font:600 12px/1.4 var(--mono);color:var(--sub)}
+.postnav .t{display:block;font-weight:600;line-height:1.45;margin-top:4px}
+.postnav a:hover .t{color:var(--orange)}
+.tolist{text-align:center;font-size:14px;margin:16px 0 0}
+@media (max-width:560px){.postnav{grid-template-columns:1fr}.postnav .nextp{text-align:left}.postnav .prev.none{display:none}}
