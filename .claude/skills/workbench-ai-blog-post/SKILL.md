@@ -84,6 +84,7 @@ nav.postnav  이전 글·다음 글 링크 (scripts/postnav.py가 자동 생성,
 1. 저장소 monkeystudi55-alt/blog, 작업 브랜치에서 posts/NNN-slug/index.html 과 img/ 작성.
 2. index.html 글 목록 맨 위에 `<li>` 추가, sitemap.xml에 `<url>` 추가.
    그다음 `python3 scripts/postnav.py`를 실행해 모든 글 하단의 이전 글·다음 글 링크를 다시 만든다(새 글의 이전 글, 직전 글의 다음 글이 함께 바뀐다). 글 목록 `<li>`의 `<div class="meta">`는 반드시 "제N화 · …"로 시작해야 한다.
+   assets/style.css를 고쳤으면 모든 HTML의 `style.css?v=날짜` 값을 새 날짜로 바꾼다(브라우저가 옛 CSS를 쓰지 않게).
 3. 전체 화면을 Playwright로 찍어(deviceScaleFactor 1, 내가 확인용) 깨진 곳 확인.
 4. PR을 열고 **머지하지 않는다.** 윤과장님에게 PR 링크와 미리보기 이미지를 보내고, 확인할 점(사실, 공개 범위, 대사 인용 괜찮은지)을 3개 이내로 묻는다.
 5. 윤과장님이 "올려" 또는 "머지해"라고 하면 머지하고, GitHub 배포 상태(deployments API)로 게시를 확인한다.
