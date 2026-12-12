@@ -36,6 +36,8 @@ blog.geoenghub.com은 지반·토목 설계 웹 도구 모음 "엔지니어의 �
 
 ## 3. 글감 뽑기
 
+**소재 범위(윤과장 2026-12-12):** 엔지니어의 작업대(tools.geoenghub.com)에 실제로 올라간 도구 이야기만 쓴다. 미공개·중단된 도구(보고서 양식 채우기 등)는 다루지 않는다. 쓰기 전에 사이트 첫 페이지 도구 목록(monkeystudi55-alt.github.io 저장소 main의 index.html)으로 공개 여부를 확인한다.
+
 1. **기록 읽기.** /mnt/project-files/devlog/devlog.md, 프로젝트 메모(/channel_private/project-*.md), 해당 도구 스레드(list_threads → read_thread, oldest_first).
 2. **원문 대사 확보.** 코디네이터가 옮긴 요약(relay)은 대사로 쓰지 않는다. relay_message_ids를 read_messages_by_id(full_bodies)로 읽어 **윤과장님이 직접 쓴 문장**만 인용한다. 맞춤법·띄어쓰기는 그대로 둔다(말맛). 길면 (…)로 줄인다. 시각은 한국 시간(UTC+9)으로 바꿔 적는다.
 3. **갈등 지점 찾기.** 좋은 글감 순서: 정정·번복 > 근거를 못 찾음 > 버그·캡처 > 숫자가 예상과 다름 > 단순 기능 추가.
